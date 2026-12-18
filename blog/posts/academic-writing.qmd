@@ -1,7 +1,7 @@
 ---
 title: "Academic writing doesn't have to be hard to read"
 date: 2026-09-14
-description: "Seven habits that make academic prose easier to read."
+description: "Eight habits that make academic prose easier to read."
 ---
 
 *NB: This document is a work in progress.*
@@ -13,7 +13,7 @@ thought from the words on the page.
 
 Students pick up the habits honestly. They read papers written this way, mistake
 difficulty for the voice of scholarship, and copy it. The habits that make prose hard to
-read are specific, though, and so are the fixes. Here are seven.
+read are specific, though, and so are the fixes. Here are eight.
 
 ## Omit needless words
 
@@ -89,6 +89,19 @@ and spends the rest of their attention on the content.
 Break the pattern and the differences you did not intend compete with the one you did.
 
 Repeat words and structure, not points. A point made twice is still a sentence to cut.
+
+## Avoid abbreviations
+
+Reading *educational attainment* takes no more effort than reading *EA*, and less unless
+the reader is thoroughly used to the abbreviation. The sentence gets longer in words, not
+in content.
+
+Word limits are there to limit content: they tell you to get to the point. Abbreviating
+to get under one is cheating. It defeats the purpose of the limit and makes the writing
+worse.
+
+Spell terms out unless the abbreviation is *very* common, like *ADHD* or *PGS*. When a
+co-author or reviewer suggests abbreviating something, be the better person and decline.
 
 ## Formality is not obscurity
 
