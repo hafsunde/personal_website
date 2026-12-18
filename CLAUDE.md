@@ -76,15 +76,34 @@ Working with the library:
 
 For maintenance later: adding a new paper should be "pull it from Zotero, append the entry, push" — not a manual transcription.
 
-### Adding a paper (procedure)
+### Updating publications (procedure)
+
+There are three cases. Each one changes `data/publications.yml` and then runs the shared steps below.
+
+**A. A new paper.**
 
 1. **Find it.** Pull the Zotero item (search by title or author; a paper that isn't in Zotero yet is not an error, so check the DOI record instead). Check for a preprint/published duplicate. Resolve the DOI through content negotiation, and take title, authors and venue from that record.
 2. **Append the entry** to `data/publications.yml`. Don't set `authorship` unless Hans Fredrik confirms joint first or last authorship.
 3. **Draft the `description`** from the abstract and have Hans Fredrik approve it before it stays.
-4. **Rebuild the CV.** The CV hashes `data/publications.yml`, so any change to it makes the CV stale and breaks the full render. Run `python scripts/cv.py build`, check that the new entries appear in the right group, then commit `assets/cv.pdf`, `cv/build.json` and `cv/cv.tex` together with the YAML.
-5. **Render everything.** Run a full `quarto render`, not a single page. A failed render leaves `_site` half-built, so never commit after a failure. Fix the cause first. A style change gives the stylesheets new hashed names, which only a full render propagates to every page.
-6. **Commit the real changes only.** Git shows many `_site` files as modified purely because of line endings; leave those out. Stage the YAML, CV files, `assets/`, `.qmd`, and the `_site` files whose diff is real. Don't push until asked.
-7. **After the push,** a stale PDF or page is usually browser cache, so check with a hard refresh before assuming the deploy failed.
+
+**B. A preprint has been published.**
+
+1. **Find the published version.** Pull it from Zotero and resolve its DOI through content negotiation. Titles, author lists and results often change in revision, so take every bibliographic field from the new record, not from the preprint entry.
+2. **Replace the preprint entry; don't add a second one.** Move it from the Preprints block to its year block, and update `title`, `authors`, `venue`, `year`, `doi`, and set `type: article`.
+3. **Rename the `id`** if the year changed, and update any reference to it in `data/selected.yml`; an unknown id stops the render.
+4. **Keep the editorial fields** (`links`, `authorship`). Recheck `description` against the published abstract, since numbers and framing often shift; if it changes, have Hans Fredrik approve the new wording.
+5. **If the paper is featured** in `data/selected.yml`, replace its `image` with the first page of the published PDF and its `abstract` with the publisher's text.
+6. **Published online without an issue:** use the online year for now, and recheck once an issue is assigned (case C). The issue year can be the following year.
+
+**C. Details of a published paper changed** (an issue assigned, a corrected title or author list): edit the entry in place. If `year` changes, move the entry to its new year block and rename the `id` as in B3.
+
+**Then, in every case:**
+
+1. **Normalise the metadata.** Imported records carry title-case inconsistency and unusual characters, such as Wiley's U+2010 hyphen in names (`Melby‐Lervåg`). Use plain ASCII hyphens.
+2. **Rebuild the CV.** The CV hashes `data/publications.yml`, so any change to it makes the CV stale and breaks the full render. Update the "Updated …" date near the top of `cv/cv.tex`, run `python scripts/cv.py build`, and check that the entries appear in the right group. Commit `assets/cv.pdf`, `cv/build.json` and `cv/cv.tex` together with the YAML.
+3. **Render everything.** Run a full `quarto render`, not a single page. A failed render leaves `_site` half-built, so never commit after a failure. Fix the cause first. A style change gives the stylesheets new hashed names, which only a full render propagates to every page.
+4. **Commit the real changes only.** Git shows many `_site` files as modified purely because of line endings; leave those out. Stage the YAML, CV files, `assets/`, `.qmd`, and the `_site` files whose diff is real. Don't push until asked.
+5. **After the push,** a stale PDF or page is usually browser cache, so check with a hard refresh before assuming the deploy failed.
 
 ## Accuracy
 

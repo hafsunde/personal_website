@@ -43,15 +43,6 @@
   type: preprint
   description: "Computes family-history-based genetic risk scores for ten diagnoses across 6.2 million Norwegian residents, finding that higher scores predict earlier onset and recurrence, that partners' scores correlate, and that within-family genotype data largely support the method's assumptions."
 
-- id: vanbergen2025educational
-  authors: ["van Bergen, E.", "Sunde, H.F.", "Rowland, C.F.", "Melby-Lervåg, M.", "Torvik, F.A."]
-  title: "Why educational inequality runs in families: Genetics matter more than environment"
-  venue: "PsyArXiv"
-  year: 2025
-  doi: "10.31234/osf.io/rehdj_v1"
-  type: preprint
-  description: "Using standardized national test scores at ages 10–14, finds that the .31 correlation between parents' education and children's achievement reflects genetic transmission (68%), parental environment (12%) and extended-family environment (20%)."
-
 - id: bernardo2026parentaleducation
   authors: ["Bernardo, J.B.", "Sunde, H.F.", "Torvik, F.A.", "van Bergen, E."]
   title: "The Link Between Parental Education and Teenagers' School Grades is Largely Genetic – Evidence from a Children-of-Twins Study"
@@ -62,6 +53,15 @@
   description: "Using grade point average at age 16, finds that teacher grades and national exams give near-identical results, and that parent–offspring resemblance reflects genetic transmission (66%), extended-family (25%) and parental (10%) transmission."
 
 # -- 2026 ----------------------------------------------------------------------
+
+- id: vanbergen2026educational
+  authors: ["van Bergen, E.", "Sunde, H.F.", "Rowland, C.F.", "Melby-Lervåg, M.", "Torvik, F.A."]
+  title: "Why educational inequality runs in families: Genetics dominates, but parents and relatives still matter"
+  venue: "Journal of Child Psychology and Psychiatry"
+  year: 2026
+  doi: "10.1111/jcpp.70273"
+  type: article
+  description: "Using standardized national test scores at ages 10–14, finds that the .32 correlation between parents' education and children's achievement reflects genetic transmission (67%), parental environment (11%) and extended-family environment (22%)."
 
 - id: bignardi2026assortative
   authors: ["Bignardi, G.", "Sunde, H.F.", "Bruins, S.", "Balbona, J.V.", "Fisher, S.E.", "Boomsma, D.I."]

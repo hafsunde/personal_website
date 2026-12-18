@@ -1,11 +1,11 @@
 {
   "inputs": {
-    "cv/cv.tex": "aea616facc928c1aaa85732c945728c8c1e90f010e92e329ee7d888982492680",
-    "data/publications.yml": "b78101904a86debe5e079692867a19176bbce2843654fd2b370631b061ac2017",
+    "cv/cv.tex": "5b94d806d2f4d6321db1c2bb4bea00fe2fedd7e2334a00a1b9008c98e685294b",
+    "data/publications.yml": "5b1bb7c885501d6938752020179900a8bb8dcaa51498dd0879ea74ae99df4775",
     "scripts/cv.py": "4aae41e0fb851eca109d58aedc072e12194c78063af9e7ed124ec1918240f382",
     "cv/requirements.txt": "0969da99a0bc2a1b71ed50584560f4588a37567ac63af3ddbaf3c4617ca5621a"
   },
-  "pdf_sha256": "3f04d62ce94e3d600ef8938088ae0f126d808865724b76040c84533781b9df79",
+  "pdf_sha256": "4fcc47717c6c24bd30fc29f8a5a211462d28aba176529db7492d8f5963189bf3",
   "toolchain": {
     "lualatex": "This is LuaHBTeX, Version 1.24.0 (MiKTeX 25.12)",
     "quarto": "1.10.18",
