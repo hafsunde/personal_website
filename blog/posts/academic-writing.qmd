@@ -25,6 +25,19 @@ Apply the test upwards. A sentence that restates the one before it, a paragraph 
 conclusion you drew two pages ago, a section that does not advance the argument: cut them
 rather than polish them. 
 
+## Avoid abbreviations
+
+Reading *educational attainment* takes no more effort than reading *EA*, and less unless
+the reader is thoroughly used to the abbreviation. The sentence gets longer in words, not
+in content.
+
+Word limits are there to limit content: they tell you to get to the point. Abbreviating
+to get under one is cheating. It defeats the purpose of the limit and makes the writing
+worse.
+
+Spell terms out unless the abbreviation is *very* common, like *ADHD* or *GWAS*. When a
+co-author or reviewer suggests abbreviating something, be the better person and decline.
+
 ## Start where the reader is
 
 Every sentence has two strong positions. The opening is read as *what this is about*, the
@@ -89,19 +102,6 @@ and spends the rest of their attention on the content.
 Break the pattern and the differences you did not intend compete with the one you did.
 
 Repeat words and structure, not points. A point made twice is still a sentence to cut.
-
-## Avoid abbreviations
-
-Reading *educational attainment* takes no more effort than reading *EA*, and less unless
-the reader is thoroughly used to the abbreviation. The sentence gets longer in words, not
-in content.
-
-Word limits are there to limit content: they tell you to get to the point. Abbreviating
-to get under one is cheating. It defeats the purpose of the limit and makes the writing
-worse.
-
-Spell terms out unless the abbreviation is *very* common, like *ADHD* or *PGS*. When a
-co-author or reviewer suggests abbreviating something, be the better person and decline.
 
 ## Formality is not obscurity
 
